@@ -1,0 +1,350 @@
+{
+  "datasets": [
+    {
+      "name": "b3f0ec25",
+      "displayName": "total_revenue",
+      "queryLines": [
+        "select sum(total_amount) as total_revenue from retail._gold.orders\r\n",
+        "where order_status != 'Cancelled';"
+      ]
+    },
+    {
+      "name": "06bca33f",
+      "displayName": "total_customers",
+      "queryLines": [
+        "select count(distinct customer_id) as total_customers from retail._gold.customers;"
+      ]
+    },
+    {
+      "name": "b1d7fe09",
+      "displayName": "total_suppliers",
+      "queryLines": [
+        "select count(*) as total_suppliers from retail._gold.suppliers;"
+      ]
+    },
+    {
+      "name": "daily_revenue",
+      "displayName": "monthly_revenue",
+      "config": {
+        "source": "retail._gold.orders",
+        "measures": [
+          {
+            "name": "total_revenue",
+            "expr": "SUM(total_amount)",
+            "comment": "Revenue excluding cancelled orders",
+            "format": {
+              "type": "currency",
+              "currencyCode": "USD",
+              "abbreviation": "compact"
+            }
+          }
+        ],
+        "filter": "order_status != 'Cancelled'",
+        "version": "1.1",
+        "comment": "Daily and monthly revenue from orders, excluding cancelled orders",
+        "dimensions": [
+          {
+            "name": "order_date",
+            "expr": "order_date",
+            "comment": "Order date (daily grain)"
+          },
+          {
+            "name": "order_month",
+            "expr": "DATE_TRUNC('MONTH', order_date)",
+            "comment": "Order month (monthwise grain)",
+            "format": {
+              "type": "date",
+              "dateFormat": "locale_short_month"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "pages": [
+    {
+      "name": "e6b40f83",
+      "displayName": "Retail",
+      "layout": [
+        {
+          "widget": {
+            "name": "b8d57842",
+            "spec": {
+              "widgetType": "text",
+              "version": 1,
+              "encodings": {
+                "text": {
+                  "lines": [
+                    "<span style=\"font-size: 36px;font-family: Tahoma;font-weight: 700;color: #99DDB4;line-height: 1.5;\">Retail Sales Dashboard</span>"
+                  ],
+                  "fields": []
+                }
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 0,
+            "width": 12,
+            "height": 2
+          }
+        },
+        {
+          "widget": {
+            "name": "total-revenue",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "b3f0ec25",
+                  "fields": [
+                    {
+                      "name": "sum(total_revenue)",
+                      "expression": "SUM(`total_revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "showDescription": true,
+                "title": {
+                  "value": "Total Revenue",
+                  "fields": []
+                },
+                "description": {
+                  "value": "This Revenue figure is without cancelled orders",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(total_revenue)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 0,
+            "y": 2,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "7f592154",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "06bca33f",
+                  "fields": [
+                    {
+                      "name": "sum(total_customers)",
+                      "expression": "SUM(`total_customers`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "showDescription": true,
+                "title": {
+                  "value": "Total Customers",
+                  "fields": []
+                },
+                "description": {
+                  "value": "Total Active Customers.",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(total_customers)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 4,
+            "y": 2,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "b18790d4",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "b1d7fe09",
+                  "fields": [
+                    {
+                      "name": "sum(total_suppliers)",
+                      "expression": "SUM(`total_suppliers`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "showDescription": true,
+                "title": {
+                  "value": "Total Suppliers",
+                  "fields": []
+                },
+                "description": {
+                  "value": "Total Active Suppliers.",
+                  "fields": []
+                }
+              },
+              "version": 2,
+              "widgetType": "counter",
+              "encodings": {
+                "value": {
+                  "fieldName": "sum(total_suppliers)"
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            }
+          },
+          "position": {
+            "x": 8,
+            "y": 2,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "widget": {
+            "name": "monthly-revenue-line",
+            "queries": [
+              {
+                "name": "main_query",
+                "query": {
+                  "datasetName": "daily_revenue",
+                  "fields": [
+                    {
+                      "name": "$order_date_levels",
+                      "variable": "order_date_levels"
+                    },
+                    {
+                      "name": "measure(total_revenue)",
+                      "expression": "MEASURE(`total_revenue`)"
+                    }
+                  ],
+                  "disaggregated": false
+                }
+              }
+            ],
+            "spec": {
+              "frame": {
+                "showTitle": true,
+                "showDescription": true,
+                "title": {
+                  "fields": [],
+                  "value": "Monthly Revenue"
+                },
+                "description": {
+                  "fields": [],
+                  "value": "Revenue by month, excluding cancelled orders"
+                }
+              },
+              "version": 3,
+              "widgetType": "line",
+              "encodings": {
+                "x": {
+                  "fieldName": "$order_date_levels",
+                  "displayName": "Order date",
+                  "scale": {
+                    "type": "temporal"
+                  }
+                },
+                "y": {
+                  "fieldName": "measure(total_revenue)",
+                  "format": {
+                    "type": "number-plain",
+                    "abbreviation": "compact",
+                    "decimalPlaces": {
+                      "type": "max",
+                      "places": 2
+                    }
+                  },
+                  "formatTemplate": "{{ @formatted }}",
+                  "displayName": "Revenue",
+                  "scale": {
+                    "type": "quantitative",
+                    "domain": {
+                      "type": "custom"
+                    }
+                  }
+                }
+              },
+              "data": {
+                "queryName": "main_query"
+              }
+            },
+            "variables": [
+              {
+                "multiLevelDate": {
+                  "field": "order_date",
+                  "levels": [
+                    {
+                      "level": "monthly",
+                      "default": true
+                    },
+                    {
+                      "level": "weekly"
+                    },
+                    {
+                      "level": "daily"
+                    }
+                  ]
+                },
+                "name": "order_date_levels"
+              }
+            ]
+          },
+          "position": {
+            "x": 0,
+            "y": 5,
+            "width": 12,
+            "height": 4
+          }
+        }
+      ],
+      "pageType": "PAGE_TYPE_CANVAS",
+      "layoutVersion": "GRID_V1"
+    }
+  ],
+  "uiSettings": {
+    "theme": {
+      "widgetHeaderAlignment": "ALIGNMENT_UNSPECIFIED"
+    },
+    "applyModeEnabled": false
+  }
+}
