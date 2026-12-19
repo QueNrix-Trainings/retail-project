@@ -1,0 +1,101 @@
+order_id,order_date,customer_id,customer_name,email,phone,city,product_id,product_name,category,supplier_id,supplier_name,quantity,unit_price,discount_pct,payment_id,payment_method,payment_status,payment_date,order_status,total_amount
+ORD1138,2026-07-26,C012,Lakshmi Devi,lakshmi.devi@example.com,9895285932,Hyderabad,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,4,2499,0,PAY5138,Net Banking,Failed,2026-07-26,Shipped,9996.0
+ORD1185,2026-09-18,C008,Divya Iyer,divya.iyer@example.com,+919249827706,Chennai,P110,Python Programming Book,Books,S005,BookWorld Publishers,3,699,10,PAY5185,Credit Card,Success,2026-09-19,Delivered,1887.3
+ORD1106,2026-02-28,C001,Ravi Kumar,ravi.kumar@example.com,9786579303,Hyderabad,P111,Data Engineering Handbook,Books,S005,BookWorld Publishers,5,899,10,PAY5106,Net Banking,Success,2026-03-01,Shipped,4045.5
+ORD1121,2026-04-12,C011,Vikram Joshi,vikram.joshi@example.com,9826600539,Pune,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,2,3499,0,PAY5121,Debit Card,Success,2026-04-12,Delivered,6998.0
+ORD1112,2026-01-26,C012,lakshmi devi,not_an_email,9895285932,Hyderabad,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,5,799,,PAY5112,CC,Success,2026-01-26,Shipped,3595.5
+ORD1132,2026/07/04,C011,VIKRAM JOSHI,vikram.joshi@example.com,9826600539,Pune,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,,3499,5,PAY5132,Cash on Delivery,Success,2026-07-05,Cancelled,6648.1
+ORD1156,2026-07-08,C013,Amit Shah,amit.shah@example.com,9685582861,Ahmedabad,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,1,3299,5,PAY5156,UPI,Pending,2026-07-08,Delivered,3134.05
+ORD1134,2026-06-06,C020,Harish Naidu,harish.naidu@example.com,+919334760738,Vijayawada,P107,Dumbbell Set,Sports,S003,FitGear Distributors,,Rs. 2999,15,PAY5134,Debit Card,Success,2026-06-06,Shipped,10196.6
+ORD1192,2026-07-23,C007,Karthik Rao,karthik.rao@example.com,9339670711,Chennai,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,4,799,0,PAY5192,Credit Card,Success,2026-07-23,Delivered,3196.0
+ORD1159,30-09-2026,C005,Arjun Mehta,,,Delhi,P107,Dumbbell Set,Sports,S003,FitGear Distributors,5,2999,5,PAY5159,UPI,Success,2026-10-01,Shipped,
+ORD1195,2026-11-07,C016,Farhan Ali,farhan.ali@example.com,9553035110,Hyderabad,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,3,1199,5,PAY5195,Debit Card,Failed,2026-11-07,Shipped,3417.15
+ORD1174,2026-05-17,C013,Amit Shah,amit.shah#example.com,9685582861,Ahmedabad,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,1,3299,15,PAY5174,netbanking,Success,2026-05-17,Delivered,2804.15
+ORD1133,2026-02-03,C017,Nisha Kapoor,nisha.kapoor@example.com,9134126396,Delhi,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,3,2499,10,PAY5133,Cash on Delivery,Success,2026-02-03,Shipped,6747.3
+ORD1157,2026-09-29,C001,Ravi Kumar,ravi.kumar@example.com,9786579303,Hyderabad,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,2,2499,5,PAY5157,Net Banking,Success,2026-09-30,Processing,4748.1
+ORD1144,2026-10-17,C018,Sanjay Menon,sanjay.menon@example.com,9131994523,Kochi,P107,Dumbbell Set,Sports,S003,FitGear Distributors,,2999,0,PAY5144,Credit Card,Success,2026-10-19,Delivered,14995.0
+ORD1122,2026-01-26,C018,Sanjay Menon,sanjay.menon@example.com,9131994523,Kochi,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,4,599,5,PAY5122,Credit Card,Success,2026-01-28,Processing,2276.2
+ORD1166,2026-04-26,C017,Nisha Kapoor,nisha.kapoor@example.com,9134126396,Delhi,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,2,3499,0,PAY5166,Debit Card,Success,2026-04-26,Processing,6998.0
+ORD1131,2026-06-30,C019,Tanvi Desai,tanvi.desai@example.com,9200604502,Ahmedabad,P106,Yoga Mat,Sports,S003,FitGear Distributors,5,999,10,PAY5131,Net Banking,Success,2026-06-30,Processing,4495.5
+ORD1135,2026-04-30,C016,Farhan Ali,farhan.ali@example.com,9553035110,HYDERABAD,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,2,2499,15,PAY5135,UPI,Pending,2026-04-30,Shipped,4248.3
+ORD1128,2026/01/22,C004,Priya Nair,priya.nair@example.com,9896233790,Bengaluru,P110,Python Programming Book,Books,S005,BookWorld Publishers,3,699,10,PAY5128,Net Banking,Success,2026-01-23,Shipped,1887.3
+ORD1136,2026-09-14,C014,Pooja Gupta,,9193349856,Mumbai,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,0,1299,10,PAY5136,Cash on Delivery,Success,2026-09-16,Delivered,4676.4
+ORD1120,2026-06-05,C019,Tanvi Desai,tanvi.desai@example.com,9200604502,Ahmedabad,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,3,799,0,PAY5120,Cash on Delivery,Success,2026-06-06,Shipped,2397.0
+ORD1125,2026-03-26,C014,Pooja Gupta,pooja.gupta#example.com,9193349856,Mumbai,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,4,1199,0,PAY5125,Credit Card,Pending,2026-03-28,Shipped,4796.0
+ORD1180,2026-10-01,C011,Vikram Joshi,vikram.joshi@example.com,9826600539,PUNE,P110,Python Programming Book,Books,S005,BookWorld Publishers,1,699,10,PAY5180,Cash on Delivery,Failed,2026-10-01,Delivered,629.1
+ORD1119,2026-08-09,C008,Divya Iyer,divya.iyer@example.com,9249827706,Chennai,P106,Yoga Mat,Sports,S003,FitGear Distributors,1,999,15,PAY5119,Net Banking,Success,2026-08-09,Shipped,849.15
+ORD1106,2026-02-28,C001,Ravi Kumar,ravi.kumar@example.com,9786579303,Hyderabad,P111,Data Engineering Handbook,Books,S005,BookWorld Publishers,5,899,10,PAY5106,Net Banking,Success,2026-03-01,Shipped,4045.5
+ORD1150,2026-11-12,C004,Priya Nair,priya.nair@example.com,9896233790,Bengaluru,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,3,599,5,PAY5150,Net Banking,Success,2026-11-14,Cancelled,1707.15
+ORD1163,2026-04-07,C016,Farhan Ali,farhan.ali@example.com,95530 35110,Hyderabad,P110,Python Programming Book,Books,S005,BookWorld Publishers,3,,10,PAY5163,Credit Card,Success,2026-04-07,Shipped,1887.3
+ORD1187,2026/11/19,C007,Karthik Rao,karthik@,,Chennai,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,5,3299,15,PAY5187,UPI,Success,2026-11-19,Delivered,14020.75
+ORD1171,2026-08-08,C005,arjun mehta,arjun.mehta@example.com,9395310485,Delhi,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,1,1299,15,PAY5171,Cash on Delivery,Success,2026-08-08,Delivered,1104.15
+ORD1177,2026-08-20,C005,Arjun Mehta,arjun.mehta@example.com,9395310485,Delhi,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,2,2499,15,PAY5177,UPI,Success,2026-08-21,Delivered,4248.3
+ORD1186,2026-10-16,C017,Nisha Kapoor,nisha.kapoor@example.com,9134126396,Delhi ,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,3,1199,10,PAY5186,Net Banking,Success,2026-10-16,Processing,3237.3
+ORD1146,2026-09-12,C002,Anjali Sharma,anjali.sharma@example.com,9219540831,Mumbai,P110,Python Programming Book,Books,S005,BookWorld Publishers,3,699,5,PAY5146,Credit Card,Pending,2026-09-12,Processing,1992.15
+ORD1162,2026-08-15,C003,Suresh Reddy,not_an_email,+91-91268-55092,Hyderabad,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,5,599,5,PAY5162,Credit Card,Success,2026-08-15,Shipped,2845.25
+ORD1141,2026-08-22,C019,Tanvi Desai,tanvi.desai@example.com,9200604502,Ahmedabad,P107,Dumbbell Set,Sports,S003,FitGear Distributors,3,2999,0,PAY5141,Cash on Delivery,Failed,2026-08-22,Delivered,8997.0
+ORD1126,2026-02-11,C015,naveen babu,naveen.babu@example.com,+91-97340-36506,Bengaluru,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,4,1299,0,PAY5126,Debit Card,Success,2026-02-12,Delivered,5196.0
+ORD1142,2026-08-14,C012,Lakshmi Devi,lakshmi.devi#example.com,9895285932,Hyderabad,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,1,2499,10,PAY5142,UPI,Success,2026-08-16,Delivered,2249.1
+ORD1165,2026-11-01,C014,Pooja Gupta,pooja.gupta@example.com,9193349856,Mumbai,P103,USB-C Cable,Electronics,S001,TechNova Supplies,5,299,0,PAY5165,Net Banking,Success,2026-11-02,Shipped,1495.0
+ORD1104,2026-10-13,C010,Meena Singh,not_an_email,9210053353,Kolkata,P111,Data Engineering Handbook,Books,S005,BookWorld Publishers,2,899,15,PAY5104,Credit Card,Success,2026-10-13,Delivered,1528.3
+ORD1173,2026-09-21,C012,Lakshmi Devi,,9895285932,Hyderabad,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,3,1299,10,PAY5173,Credit Card,Success,2026-09-21,Delivered,3507.3
+ORD1179,2026-10-10,C013,Amit Shah,amit.shah@example.com,9685582861,Ahmedabad,P103,USB-C Cable,Electronics,S001,TechNova Supplies,5,299,10,PAY5179,NET BANKING,Success,2026-10-10,Delivered,1345.5
+ORD1152,2026-03-31,C019,TANVI DESAI,tanvi.desai@example.com,9200604502,Ahmedabad,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,1,Rs. 1299,15,PAY5152,Credit Card,Success,2026-03-31,Delivered,1104.15
+ORD1167,2026-07-30,C016,Farhan Ali,farhan.ali@example.com,9553035110,Hyderabad,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,3,799,15,PAY5167,Cash on Delivery,Success,2026-08-01,Processing,2037.45
+ORD1107,2026-09-29,C007,Karthik Rao,karthik.rao@example.com,9339670711,Chennai,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,1,"3,299",10,PAY5107,Credit Card,Success,2026-09-30,Shipped,2969.1
+ORD1193,2026-06-22,C007,Karthik Rao,karthik.rao#example.com,9339670711,Chennai,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,3,799,10,PAY5193,Credit Card,Failed,2026-06-24,Delivered,2157.3
+ORD1114,2026-09-28,C011,Vikram  Joshi,vikram.joshi@example.com,9826600539,Pune,P110,Python Programming Book,Books,S005,BookWorld Publishers,1,699,15,PAY5114,Debit Card,Pending,2026-09-28,Processing,594.15
+ORD1194,2026-05-14,C020,Harish Naidu,harish.naidu@example.com,9334760738,Vijayawada,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,5,799,5,PAY5194,Credit Card,Failed,2026-05-14,Delivered,3795.25
+ORD1102,"Aug 05, 2026",C007,Karthik Rao,karthik.rao@example.com,9339670711,CHENNAI,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,3,1199,5,PAY5102,DC,Success,2026-08-06,Delivered,3417.15
+ORD1140,2026-11-03,C014,Pooja Gupta,pooja.gupta@example.com,,Mumbai,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,4,3499,0,PAY5140,UPI,Success,2026-11-05,Processing,13996.0
+ORD1127,2026-03-27,C010,Meena  Singh,,9210053353,Kolkata,P106,Yoga Mat,Sports,S003,FitGear Distributors,5,999,10,PAY5127,UPI,Failed,2026-03-27,Delivered,4495.5
+ORD1143,2026-01-19,C017,Nisha Kapoor,nisha.kapoor@example.com,9134126396,Delhi,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,5,3299,0,PAY5143,upi,Success,2026-01-20,Shipped,16495.0
+ORD1172,"Feb 04, 2026",C001,Ravi Kumar,ravi.kumar@example.com,9786579303,Hyderabad,P106,Yoga Mat,Sports,S003,FitGear Distributors,3,999,5,PAY5172,CC,failed,2026-02-05,shipped,2847.15
+ORD1196,24-09-2026,C007,Karthik Rao,karthik.rao@example.com,9339670711,Chennai,P106,Yoga Mat,Sports,S003,FitGear Distributors,4,₹999,0,PAY5196,UPI,Failed,2026-09-26,Delivered,3996.0
+ORD1164,2026-06-23,C014,Pooja Gupta,pooja.gupta@example.com,9193349856,Mumbai,P107,Dumbbell Set,Sports,S003,FitGear Distributors,5,2999,10,PAY5164,Cash on Delivery,Success,2026-06-23,Shipped,13495.5
+ORD1147,2026-08-01,C011,Vikram Joshi,vikram.joshi@example.com,9826600539,Pune,P106,Yoga Mat,Sports,S003,FitGear Distributors,2,999,0,PAY5147,debit card,Success,2026-08-02,Shipped,1998.0
+ORD1113,2026/07/22,C009,Rahul Verma,rahul.verma@example.com,9890779946,Delhi,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,1,1299,15,PAY5113,Net Banking,Failed,2026-07-22,Processing,1104.15
+ORD1178,2026-01-14,C009,rahul verma,rahul.verma@example.com,9890779946,Delhi,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,3,599,10,PAY5178,Cash on Delivery,Pending,2026-01-14,Processing,1617.3
+ORD1110,2026-05-08,C012,Lakshmi Devi,lakshmi.devi@example.com,9895285932,Hyderabad,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,2,₹2499,0,PAY5110,Credit Card,Success,2026-05-08,Processing,4998.0
+ORD1175,"Nov 23, 2026",C002,Anjali Sharma,anjali.sharma@example.com,+91-92195-40831,Mumbai,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,3,2499,5,PAY5175,Credit Card,Success,2026-11-23,Cancelled,7122.15
+ORD1130,2026-01-06,C010,Meena Singh,meena.singh@example.com,9210053353,Kolkata ,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,4,3299,0,PAY5130,UPI,Success,2026-01-08,Delivered,13196.0
+ORD1176,2026-03-12,C003,SURESH REDDY,suresh.reddy@example.com,9126855092,Hyderabad,P110,Python Programming Book,Books,S005,BookWorld Publishers,4,699,5,PAY5176,Cash on Delivery,Success,2026-03-12,Processing,2656.2
+ORD1115,2026-11-21,C002,Anjali Sharma,anjali.sharma@example.com,9219540831,Mumbai ,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,4,Rs. 2499,5,PAY5115,Net Banking,Success,2026-11-21,Delivered,9496.2
+ORD1191,2026-03-12,C017,Nisha Kapoor,nisha.kapoor@example.com,9134126396,Delhi,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,1,"2,499",10,PAY5191,Cash on Delivery,Success,2026-03-14,Processing,2249.1
+ORD1181,2026-11-18,C001,ravi kumar,not_an_email,9786579303,Hyderabad,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,4,599,5,PAY5181,Cash on Delivery,Failed,2026-11-20,Processing,2276.2
+ORD1155,2026-08-10,C003,Suresh Reddy,suresh.reddy@example.com,9126855092,Hyderabad,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,1,₹2499,5,PAY5155,CC,Success,2026-08-11,Shipped,2374.05
+ORD1160,2026-11-13,C012,Lakshmi Devi,lakshmi.devi@example.com,9895285932,Hyderabad,P103,USB-C Cable,Electronics,S001,TechNova Supplies,4,299,15,PAY5160,NET BANKING,Success,2026-11-13,Delivered,1016.6
+ORD1139,2026-03-23,C009,Rahul Verma,rahul.verma@example.com,9890779946,Delhi,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,3,1199,10,PAY5139,Net Banking,Success,2026-03-23,Shipped,3237.3
+ORD1103,2026-02-05,C020,Harish Naidu,harish.naidu@example.com,+919334760738,Vijayawada,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,1,3499,15,PAY5103,debit card,Success,2026-02-05,Processing,2974.15
+ORD1101,2026-05-21,C004,PRIYA NAIR,priya@,9896233790,Bengaluru,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,2,799,0,PAY5101,UPI,Success,2026-05-21,Delivered,1598.0
+ORD1129,2026-08-12,C017,Nisha Kapoor,nisha.kapoor@example.com,9134126396,Delhi,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,5,599,10,PAY5129,Debit Card,Success,2026-08-12,Processing,2695.5
+ORD1117,2026-05-08,C015,Naveen Babu,naveen.babu@example.com,9734036506,Bengaluru,P111,Data Engineering Handbook,Books,S005,BookWorld Publishers,0,899,0,PAY5117,Net Banking,Failed,2026-05-08,Delivered,2697.0
+ORD1168,2026-11-06,C007,Karthik  Rao,karthik.rao@example.com,9339670711,Chennai,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,2,3499,5,PAY5168,Cash on Delivery,Success,2026-11-07,Shipped,6648.1
+ORD1151,2026-11-24,C008,Divya Iyer,divya.iyer@example.com,9249827706,Chennai,P111,Data Engineering Handbook,Books,S005,BookWorld Publishers,5,899,0,PAY5151,Credit Card,Success,2026-11-24,Processing,4495.0
+ORD1169,2026-08-01,C013,AMIT SHAH,amit.shah@example.com,9685582861,Ahmedabad,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,1,799,5,PAY5169,Credit Card,Success,2026-08-01,Processing,759.05
+ORD1123,23-11-2026,C010,Meena Singh,meena.singh@example.com,9210053353,Kolkata,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,3,3499,10,PAY5123,CC,Success,2026-11-25,Shipped,9447.3
+ORD1116,2026-06-07,C005,Arjun Mehta,arjun.mehta@example.com,9395310485,Delhi,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,3,799,0,PAY5116,UPI,Success,2026-06-07,Delivered,2397.0
+ORD1155,2026-08-10,C003,Suresh Reddy,suresh.reddy@example.com,9126855092,Hyderabad,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,1,₹2499,5,PAY5155,CC,Success,2026-08-11,Shipped,2374.05
+ORD1189,2026-04-26,C019,Tanvi Desai,tanvi.desai@example.com,9200604502,Ahmedabad,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,3,1299,5,PAY5189,UPI,Failed,2026-04-28,Delivered,3702.15
+ORD1175,"Nov 23, 2026",C002,Anjali Sharma,anjali.sharma@example.com,+91-92195-40831,Mumbai,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,3,2499,5,PAY5175,Credit Card,Success,2026-11-23,Cancelled,7122.15
+ORD1111,2026-04-20,C017,Nisha Kapoor,nisha.kapoor@example.com,9134126396,Delhi,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,3,599,0,PAY5111,Credit Card,Success,2026-04-22,Processing,1797.0
+ORD1182,2026-10-15,C013,amit shah,amit.shah@example.com,9685582861,Ahmedabad,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,1,3299,5,PAY5182,Credit Card,Success,2026-10-17,Shipped,3134.05
+ORD1184,24-01-2026,C014,Pooja Gupta,pooja.gupta@example.com,9193349856,Mumbai,P106,Yoga Mat,Sports,S003,FitGear Distributors,3,999,0,PAY5184,Credit Card,Pending,2026-01-25,Shipped,2997.0
+ORD1158,2026-02-28,C008,Divya Iyer,divya.iyer@example.com,+91-92498-27706,Chennai,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,3,3299,5,PAY5158,UPI,Success,2026-03-02,Processing,9402.15
+ORD1149,2026-06-04,C016,Farhan Ali,farhan@,+919553035110,Hyderabad,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,5,1199,5,PAY5149,Credit Card,Success,2026-06-04,Delivered,5695.25
+ORD1148,2026-07-07,C014,Pooja Gupta,pooja.gupta@example.com,9193349856,Mumbai,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,1,3299,5,PAY5148,Cash on Delivery,Success,2026-07-09,Processing,3134.05
+ORD1154,2026-11-06,C016,Farhan Ali,farhan.ali@example.com,9553035110,Hyderabad,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,4,3299,0,PAY5154,Debit Card,Failed,2026-11-06,Delivered,13196.0
+ORD1188,2026-03-12,C002,Anjali Sharma,anjali.sharma@example.com,9219540831,Mumbai,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,4,1199,0,PAY5188,Debit Card,Pending,2026-03-14,Processing,4796.0
+ORD1183,2026-09-13,C018,Sanjay Menon,sanjay.menon@example.com,9131994523,Kochi,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,3,599,10,PAY5183,Debit Card,Success,2026-09-15,Delivered,1617.3
+ORD1118,2026/10/02,C018,Sanjay Menon,sanjay.menon@example.com,9131994523,Kochi,P107,Dumbbell Set,Sports,S003,FitGear Distributors,3,2999,0,PAY5118,CC,,2026-10-03,Processing,8997.0
+ORD1124,2026-10-27,C015,Naveen Babu,naveen.babu@example.com,9734036506,Bengaluru,P107,Dumbbell Set,Sports,S003,FitGear Distributors,5,2999,0,PAY5124,Cash on Delivery,Pending,2026-10-28,Processing,14995.0
+ORD1153,2026-08-23,C018,Sanjay Menon,sanjay.menon@example.com,91319 94523,Kochi,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,5,Rs. 1299,0,PAY5153,Debit Card,Success,2026-08-25,Shipped,6495.0
+ORD1137,2026-08-15,C018,Sanjay Menon,sanjay.menon@example.com,91319 94523,Kochi,P111,Data Engineering Handbook,Books,S005,BookWorld Publishers,3,899,0,PAY5137,Cash on Delivery,Pending,2026-08-17,processing,2697.0
+ORD1105,2026-10-27,C019,tanvi desai,,9200604502,Ahmedabad,P105,Non-stick Pan,Home & Kitchen,S002,HomeEase Traders,4,1299,10,PAY5105,Credit Card,Success,2026-10-27,Processing,4676.4
+ORD1161,2026-02-22,C005,Arjun Mehta,arjun.mehta@example.com,9395310485,Delhi,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,2,3499,5,PAY5161,Cash on Delivery,Success,2026-02-22,Delivered,6648.1
+ORD1110,2026-05-08,C012,Lakshmi Devi,lakshmi.devi@example.com,9895285932,Hyderabad,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,2,₹2499,0,PAY5110,Credit Card,Success,2026-05-08,Processing,4998.0
+ORD1108,2026-05-16,C019,Tanvi Desai,tanvi.desai@example.com,9200604502,Ahmedabad,P103,USB-C Cable,Electronics,S001,TechNova Supplies,4,299,,PAY5108,Debit Card,Success,2026-05-16,delivered,1076.4
+ORD1170,"Jan 10, 2026",C001,Ravi Kumar,ravi.kumar@example.com,9786579303,Hyderabad,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,2,2499,0,PAY5170,Debit Card,,2026-01-12,Shipped,4998.0
+ORD1109,2026-02-06,C002,Anjali Sharma,anjali.sharma@example.com,9219540831,Mumbai,P106,Yoga Mat,Sports,S003,FitGear Distributors,4,999,5,PAY5109,Cash on Delivery,Success,2026-02-06,cancelled,3796.2
+ORD1190,2026-02-10,C011,Vikram Joshi,vikram.joshi@example.com,+919826600539,Pune,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,3,1199,10,PAY5190,UPI,Failed,2026-02-10,DELIVERED,3237.3
+ORD1145,2026-06-03,C013,Amit Shah,amit.shah@example.com,9685582861,Ahmedabad,P110,Python Programming Book,Books,S005,BookWorld Publishers,5,699,5,PAY5145,Net Banking,Failed,2026-06-04,Delivered,3320.25

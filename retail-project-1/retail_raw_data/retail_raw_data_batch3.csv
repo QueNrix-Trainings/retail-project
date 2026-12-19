@@ -1,0 +1,101 @@
+order_id,order_date,customer_id,customer_name,email,phone,city,product_id,product_name,category,supplier_id,supplier_name,quantity,unit_price,discount_pct,payment_id,payment_method,payment_status,payment_date,order_status,total_amount
+ORD1258,2026-02-14,C027,Manoj Tiwari,manoj.tiwari@example.com,9826011345,Indore,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,4,1199,15,PAY5258,Credit Card,SUCCESS,2026-02-15,Processing,4076.6
+ORD1231,2026-01-01,C028,Shreya Kulkarni,shreya.kulkarni@example.com,94223 87761,Nagpur,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,1,599,5,PAY5231,debit card,,2026-01-01,Shipped,569.05
+ORD1287,2026-05-06,C018,Sanjay  Menon,sanjay.menon@example.com,+91-91319-94523,Kochi,P118,Board Game Classic,Toys,S007,PlayZone Traders,3,899,15,PAY5287,UPI,Success,2026-05-06,Shipped,2292.45
+ORD1232,09-05-2026,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh,P111,Data Engineering Handbook,Books,S005,BookWorld Publishers,4,,15,PAY5232,UPI,Success,2026-05-09,Cancelled,3056.6
+ORD1224,2026-09-10,C024,Deepika Rao,deepika.rao#example.com,9849310456,Visakhapatnam,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,3,649,,PAY5224,netbanking,Success,2026-09-10,Cancelled,1947.0
+ORD1269,2026-01-18,C028,Shreya Kulkarni,shreya.kulkarni@example.com,9422387761,Nagpur,P103,USB-C Cable,Electronics,S001,TechNova Supplies,2,299,15,PAY5269,Credit Card,Success,2026-01-18,Shipped,508.3
+ORD1211,2026-12-01,C030,Pallavi Reddy,pallavi.reddy@example.com,9908712345,Hyderabad,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,3,599,15,PAY5211,Credit Card,Success,2026-12-03,Shipped,1527.45
+ORD1294,2026-03-13,C005,Arjun Mehta,arjun.mehta@example.com,9395310485,Delhi,P118,Board Game Classic,Toys,S007,PlayZone Traders,5,899,0,PAY5294,debit card,Pending,2026-03-13,Shipped,4495.0
+ORD1273,2026-04-19,C029,Tarun Bhatia,tarun.bhatia@example.com,9811456620,Delhi,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,2,649,15,PAY5273,Credit Card,Success,2026-04-19,Processing,1103.3
+ORD1208,2026-02-06,C028,Shreya Kulkarni,shreya.kulkarni@example.com,9422387761,Nagpur,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,2,649,15,PAY5208,Cash on Delivery,Success,2026-02-07,Delivered,1103.3
+ORD1267,2026-03-27,C024,Deepika Rao,deepika.rao@example.com,9849310456,Visakhapatnam,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,5,3299,15,PAY5267,upi,Pending,2026-03-28,Delivered,14020.75
+ORD1245,2026-12-08,C024,Deepika Rao,deepika.rao@example.com,9849310456,Visakhapatnam,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,,799,0,PAY5245,Net Banking,Success,2026-12-09,Shipped,2397.0
+ORD1279,2026-01-18,C029,Tarun Bhatia,tarun@,9811456620,Delhi,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,2,599,10,PAY5279,Cash on Delivery,Success,2026-01-19,shipped,1078.2
+ORD1285,2026-05-22,C021,Rohit Malhotra,rohit.malhotra#example.com,9414201133,Jaipur,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,5,3499,0,PAY5285,Cash on Delivery,Success,2026-05-22,Delivered,17495.0
+ORD1235,2026/03/26,C026,Ananya Bose,ananya.bose@example.com,9830125577,Kolkata,P102,Bluetooth Headphones,Electronics,S001,TechNova Supplies,3,,0,PAY5235,Debit Card,Success,2026-03-28,Shipped,7497.0
+ORD1277,2026-07-15,C029,Tarun Bhatia,tarun.bhatia@example.com,9811456620,Delhi,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,2,649,15,PAY5277,Cash on Delivery,Success,2026-07-17,Processing,1103.3
+ORD1206,2026-08-09,C026,Ananya Bose,ananya.bose@example.com,9830125577,Kolkata,P118,Board Game Classic,Toys,S007,PlayZone Traders,4,899,,PAY5206,Debit Card,Failed,2026-08-11,Processing,3416.2
+ORD1249,2026-11-12,C022,Sneha Pillai,sneha.pillai@example.com,9847112290,Kochi,P115,Sunscreen Lotion,Beauty,S006,GlowCare Cosmetics,5,349,0,PAY5249,Net Banking,success,2026-11-13,SHIPPED,1745.0
+ORD1293,2026-03-25,C030,Pallavi Reddy,not_an_email,9908712345,Hyderabad,P118,Board Game Classic,Toys,S007,PlayZone Traders,2,899,5,PAY5293,Cash on Delivery,Pending,2026-03-26,Processing,1708.1
+ORD1259,2026-08-26,C029,Tarun Bhatia,tarun.bhatia@example.com,9811456620,Delhi,P103,USB-C Cable,Electronics,S001,TechNova Supplies,4,299,15,PAY5259,Credit Card,Success,2026-08-27,Shipped,1016.6
+ORD1290,2026-12-06,C026,Ananya Bose,ananya.bose@example.com,9830125577,Kolkata,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,5,849,,PAY5290,Cash on Delivery,Success,2026-12-06,DELIVERED,4245.0
+ORD1228,2026-10-09,C027,Manoj Tiwari,manoj.tiwari@example.com,+91-98260-11345,Indore,P109,Running Shoes,Fashion,S004,StyleHub Wholesale,2,3299,15,PAY5228,Debit Card,Success,2026-10-11,Delivered,5608.3
+ORD1205,2026-08-17,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh,P117,Remote Control Car,Toys,S007,PlayZone Traders,3,1799,15,PAY5205,Net Banking,Success,2026-08-19,Cancelled,4587.45
+ORD1217,2026-04-03,C003,Suresh Reddy,suresh.reddy@example.com,9126855092,Hyderabad,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,3,799,0,PAY5217,UPI,,2026-04-04,Cancelled,2397.0
+ORD1229,2026-03-03,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,2,849,15,PAY5229,Credit Card,Success,2026-03-05,Delivered,1443.3
+ORD1264,2026-11-18,C022,Sneha Pillai,sneha.pillai@example.com,9847112290,Kochi,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,5,849,15,PAY5264,NET BANKING,Success,2026-11-18,Shipped,3608.25
+ORD1258,2026-02-14,C027,Manoj Tiwari,manoj.tiwari@example.com,9826011345,Indore,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,4,1199,15,PAY5258,Credit Card,SUCCESS,2026-02-15,Processing,4076.6
+ORD1262,2026-07-24,C022,SNEHA PILLAI,sneha.pillai@example.com,9847112290,Kochi,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,5,3499,,PAY5262,Net Banking,Pending,2026-07-26,Delivered,14870.75
+ORD1218,2026-08-21,C024,DEEPIKA RAO,deepika.rao@example.com,9849310456,Visakhapatnam,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,1,599,5,PAY5218,Debit Card,Pending,2026-08-22,Processing,569.05
+ORD1202,2026-10-27,C022,Sneha Pillai,sneha.pillai@example.com,9847112290,Kochi,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,3,599,0,PAY5202,Cash on Delivery,success,2026-10-27,Delivered,1797.0
+ORD1216,2026-03-24,C028,shreya kulkarni,shreya.kulkarni@example.com,9422387761,Nagpur,P116,Building Blocks Set,Toys,S007,PlayZone Traders,5,1199,5,PAY5216,Net Banking,Success,2026-03-24,Processing,5695.25
+ORD1255,2026-07-16,C026,Ananya Bose,ananya.bose@example.com,9830125577,Kolkata,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,1,599,5,PAY5255,Credit Card,Success,2026-07-16,Delivered,569.05
+ORD1283,2026-03-18,C029,Tarun Bhatia,tarun.bhatia@example.com,98114 56620,Delhi,P108,Mens T-Shirt,Fashion,S004,StyleHub Wholesale,3,599,5,PAY5283,Credit Card,Success,2026-03-19,Delivered,1707.15
+ORD1202,2026-10-27,C022,Sneha Pillai,sneha.pillai@example.com,9847112290,Kochi,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,3,599,0,PAY5202,Cash on Delivery,success,2026-10-27,Delivered,1797.0
+ORD1251,2026-05-08,C030,Pallavi Reddy,pallavi.reddy@example.com,9908712345,Hyderabad,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,2,649,0,PAY5251,Cash on Delivery,Success,2026-05-10,Delivered,1298.0
+ORD1250,"Oct 29, 2026",C029,Tarun Bhatia,tarun.bhatia@example.com,98114 56620,Delhi,P117,Remote Control Car,Toys,S007,PlayZone Traders,2,1799,0,PAY5250,UPI,,2026-10-29,Shipped,3598.0
+ORD1226,2026-07-06,C029,Tarun Bhatia,tarun.bhatia@example.com,9811456620,Delhi,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,2,599,10,PAY5226,Credit Card,Success,2026-07-06,Processing,1078.2
+ORD1246,2026/03/07,C028,Shreya  Kulkarni,shreya.kulkarni@example.com,9422387761,NAGPUR,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,3,599,5,PAY5246,UPI,success,2026-03-07,Delivered,1707.15
+ORD1242,2026-12-01,C029,Tarun Bhatia,not_an_email,9811456620,Delhi,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,2,,5,PAY5242,Net Banking,Failed,2026-12-02,Processing,1138.1
+ORD1236,2026-02-14,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh,P107,Dumbbell Set,Sports,S003,FitGear Distributors,1,2999,,PAY5236,NET BANKING,Success,2026-02-16,Delivered,2549.15
+ORD1288,2026-05-14,C001,Ravi  Kumar,ravi.kumar@example.com,+91-97865-79303,Hyderabad,P116,Building Blocks Set,Toys,S007,PlayZone Traders,1,1199,10,PAY5288,netbanking,Pending,2026-05-14,Shipped,1079.1
+ORD1243,2026-07-27,C023,Imran Qureshi,imran.qureshi@example.com,9415088712,Lucknow,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,5,599,5,PAY5243,Credit Card,Success,2026-07-27,Delivered,2845.25
+ORD1201,2026-06-15,C021,ROHIT MALHOTRA,rohit.malhotra@example.com,9414201133,JAIPUR,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,2,799,5,PAY5201,CC,Failed,2026-06-15,Delivered,1518.1
+ORD1256,2026-06-14,C025,GAURAV CHOPRA,gaurav.chopra@example.com,9876543120,CHANDIGARH,P118,Board Game Classic,Toys,S007,PlayZone Traders,5,899,10,PAY5256,Cash on Delivery,Success,2026-06-14,Processing,4045.5
+ORD1203,2026-09-30,C023,Imran Qureshi,imran.qureshi@example.com,9415088712,Lucknow,P115,Sunscreen Lotion,Beauty,S006,GlowCare Cosmetics,4,349,5,PAY5203,Debit Card,Success,2026-10-01,Shipped,1326.2
+ORD1289,2026-03-26,C030,Pallavi Reddy,pallavi.reddy@example.com,9908712345,Hyderabad,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,1,849,15,PAY5289,Net Banking,Success,2026-03-26,Cancelled,721.65
+ORD1261,2026-11-06,C028,Shreya Kulkarni,shreya.kulkarni@example.com,9422387761,Nagpur,P117,Remote Control Car,Toys,S007,PlayZone Traders,5,1799,5,PAY5261,Debit Card,Success,2026-11-08,Delivered,8545.25
+ORD1291,2026-11-15,C029,Tarun Bhatia,tarun.bhatia@example.com,98114 56620,Delhi,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,1,799,5,PAY5291,Credit Card,Success,2026-11-15,Shipped,759.05
+ORD1270,"Apr 15, 2026",C025,Gaurav Chopra,gaurav.chopra#example.com,9876543120,Chandigarh,P106,Yoga Mat,Sports,S003,FitGear Distributors,5,999,10,PAY5270,CC,Success,2026-04-16,Processing,4495.5
+ORD1207,2026-09-21,C027,Manoj Tiwari,manoj.tiwari@example.com,9826011345,Indore,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,5,849,15,PAY5207,NET BANKING,Failed,2026-09-23,Delivered,3608.25
+ORD1239,2026-08-02,C028,Shreya Kulkarni,shreya.kulkarni@example.com,9422387761,Nagpur,P115,Sunscreen Lotion,Beauty,S006,GlowCare Cosmetics,4,349,15,PAY5239,UPI,Failed,2026-08-02,Delivered,1186.6
+ORD1237,2026/05/15,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh ,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,5,799,15,PAY5237,Debit Card,Failed,2026-05-16,Processing,3395.75
+ORD1275,2026-11-19,C022,sneha pillai,sneha.pillai@example.com,9847112290,Kochi,P115,Sunscreen Lotion,Beauty,S006,GlowCare Cosmetics,4,349,10,PAY5275,Debit Card,Success,2026-11-20,Processing,1256.4
+ORD1204,2026-03-19,C024,Deepika Rao,deepika.rao@example.com,+91-98493-10456,visakhapatnam,P116,Building Blocks Set,Toys,S007,PlayZone Traders,4,1199,5,PAY5204,Credit Card,Success,2026-03-20,Cancelled,4556.2
+ORD1278,2026-04-07,C028,Shreya Kulkarni,shreya.kulkarni@example.com,+919422387761,NAGPUR,P116,Building Blocks Set,Toys,S007,PlayZone Traders,2,1199,0,PAY5278,UPI,Success,2026-04-08,Delivered,2398.0
+ORD1227,2026-07-21,C025,Gaurav Chopra,not_an_email,9876543120,Chandigarh,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,3,599,10,PAY5227,Debit Card,Success,2026-07-22,Processing,
+ORD1296,2026/06/15,C022,Sneha Pillai,sneha.pillai@example.com,9847112290,Kochi,P106,Yoga Mat,Sports,S003,FitGear Distributors,5,999,5,PAY5296,Debit Card,Success,2026-06-15,Delivered,4745.25
+ORD1260,2026-03-26,C024,Deepika Rao,deepika.rao@example.com,9849310456,Visakhapatnam,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,5,599,,PAY5260,Credit Card,Success,2026-03-26,Processing,2995.0
+ORD1214,2026-02-24,C029,Tarun Bhatia,tarun.bhatia@example.com,9811456620,Delhi,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,4,649,0,PAY5214,Net Banking,Success,2026-02-24,Delivered,2596.0
+ORD1233,29-11-2026,C024,Deepika Rao,deepika.rao@example.com,9849310456,Visakhapatnam,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,3,849,0,PAY5233,COD,Success,2026-12-01,Delivered,2547.0
+ORD1295,2026-02-26,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh,P110,Python Programming Book,Books,S005,BookWorld Publishers,3,699,10,PAY5295,Net Banking,Failed,2026-02-27,Processing,1887.3
+ORD1219,2026-01-08,C021,Rohit Malhotra,rohit.malhotra@example.com,9414201133,Jaipur,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,1,799,15,PAY5219,Debit Card,Success,2026-01-10,Shipped,679.15
+ORD1234,2026-04-29,C011,Vikram Joshi,vikram.joshi@example.com,+91-98266-00539,Pune,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,4,3499,,PAY5234,Credit Card,Success,2026-05-01,Processing,13996.0
+ORD1221,2026-06-08,C019,Tanvi Desai,tanvi.desai@example.com,+91-92006-04502,Ahmedabad,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,2,799,,PAY5221,netbanking,Success,2026-06-08,Delivered,1518.1
+ORD1286,23-09-2026,C029,Tarun Bhatia,tarun.bhatia@example.com,9811456620,Delhi,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,3,799,,PAY5286,Debit Card,Success,2026-09-25,Shipped,2277.15
+ORD1271,2026-07-12,C029,Tarun Bhatia,tarun.bhatia@example.com,98114 56620,Delhi,P110,Python Programming Book,Books,S005,BookWorld Publishers,5,,0,PAY5271,UPI,Pending,2026-07-12,Cancelled,3495.0
+ORD1282,2026-01-19,C021,Rohit Malhotra,rohit.malhotra@example.com,+91-94142-01133,JAIPUR,P116,Building Blocks Set,Toys,S007,PlayZone Traders,2,1199,0,PAY5282,DC,Success,2026-01-19,Shipped,2398.0
+ORD1238,2026-03-19,C028,Shreya Kulkarni,shreya.kulkarni@example.com,9422387761,Nagpur,P117,Remote Control Car,Toys,S007,PlayZone Traders,5,1799,5,PAY5238,NET BANKING,Success,2026-03-19,Processing,8545.25
+ORD1215,2026-08-18,C025,Gaurav Chopra,gaurav.chopra@example.com,98765 43120,Chandigarh,P104,Mixer Grinder,Home & Kitchen,S002,HomeEase Traders,2,3499,5,PAY5215,Net Banking,Success,2026-08-18,Processing,6648.1
+ORD1223,2026-03-10,C009,Rahul Verma,rahul.verma@example.com,+91-98907-79946,Delhi,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,5,799,5,PAY5223,UPI,SUCCESS,2026-03-10,Processing,3795.25
+ORD1266,2026-03-20,C022,Sneha Pillai,sneha.pillai@example.com,+91-98471-12290,Kochi ,P118,Board Game Classic,Toys,S007,PlayZone Traders,3,899,5,PAY5266,upi,Success,2026-03-21,Delivered,2562.15
+ORD1240,2026-11-29,C024,Deepika Rao,deepika.rao@example.com,9849310456,Visakhapatnam,P116,Building Blocks Set,Toys,S007,PlayZone Traders,1,₹1199,15,PAY5240,Credit Card,success,2026-12-01,Delivered,1019.15
+ORD1210,2026-04-27,C030,Pallavi Reddy,pallavi.reddy@example.com,9908712345,Hyderabad,P112,Desk Lamp,Home & Kitchen,S002,HomeEase Traders,2,1199,10,PAY5210,upi,Success,2026-04-27,Processing,2158.2
+ORD1281,2026-05-13,C029,TARUN BHATIA,tarun.bhatia@example.com,9811456620,Delhi,P101,Wireless Mouse,Electronics,S001,TechNova Supplies,4,799,15,PAY5281,Credit Card,Failed,2026-05-13,Shipped,2716.6
+ORD1241,2026/04/22,C021,Rohit Malhotra,rohit.malhotra@example.com,9414201133,Jaipur,P118,Board Game Classic,Toys,S007,PlayZone Traders,1,899,5,PAY5241,CC,Success,2026-04-23,Delivered,854.05
+ORD1247,2026-05-28,C024,Deepika Rao,deepika.rao@example.com,+919849310456,Visakhapatnam,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,2,649,15,PAY5247,UPI,Success,2026-05-29,delivered,1103.3
+ORD1222,2026/06/16,C005,Arjun Mehta,arjun.mehta@example.com,9395310485,Delhi,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,5,849,10,PAY5222,UPI,Success,2026-06-16,Processing,3820.5
+ORD1212,2026-12-02,C023,Imran Qureshi,,9415088712,Lucknow,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,2,649,15,PAY5212,Cash on Delivery,Pending,2026-12-03,shipped,1103.3
+ORD1245,2026-12-08,C024,Deepika Rao,deepika.rao@example.com,9849310456,Visakhapatnam,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,,799,0,PAY5245,Net Banking,Success,2026-12-09,Shipped,2397.0
+ORD1244,2026-09-05,C024,Deepika Rao,deepika.rao@example.com,9849310456,Visakhapatnam,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,3,799,0,PAY5244,Net Banking,Pending,2026-09-05,Shipped,2397.0
+ORD1276,2026-08-20,C027,Manoj Tiwari,manoj.tiwari@example.com,9826011345,Indore,P116,Building Blocks Set,Toys,S007,PlayZone Traders,3,1199,15,PAY5276,Net Banking,Success,2026-08-22,Processing,3057.45
+ORD1280,2026-11-03,C016,Farhan Ali,farhan.ali#example.com,9553035110,Hyderabad,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,5,599,5,PAY5280,Debit Card,Success,2026-11-04,Cancelled,2845.25
+ORD1257,2026-02-18,C021,Rohit Malhotra,rohit.malhotra@example.com,9414201133,Jaipur,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,4,649,15,PAY5257,Cash on Delivery,Success,2026-02-19,Shipped,2206.6
+ORD1292,2026-05-28,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh,P110,Python Programming Book,Books,S005,BookWorld Publishers,3,699,5,PAY5292,Net Banking,Success,2026-05-30,Shipped,1992.15
+ORD1263,2026-10-22,C024,Deepika Rao,deepika.rao@example.com,9849310456,Visakhapatnam,P114,Lipstick Set,Beauty,S006,GlowCare Cosmetics,4,599,10,PAY5263,COD,Success,2026-10-22,Cancelled,2156.4
+ORD1254,"Oct 20, 2026",C021,ROHIT MALHOTRA,rohit@,9414201133,Jaipur,P116,Building Blocks Set,Toys,S007,PlayZone Traders,3,,0,PAY5254,Cash on Delivery,Success,2026-10-20,Shipped,3597.0
+ORD1225,2026/08/27,C029,Tarun Bhatia,tarun.bhatia@example.com,9811456620,Delhi,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,1,649,10,PAY5225,Debit Card,Success,2026-08-29,Processing,584.1
+ORD1220,2026-01-28,C023,IMRAN QURESHI,imran.qureshi@example.com,9415088712,Lucknow,P118,Board Game Classic,Toys,S007,PlayZone Traders,1,899,,PAY5220,UPI,Success,2026-01-29,SHIPPED,899.0
+ORD1274,2026/08/24,C022,Sneha Pillai,sneha.pillai@example.com,9847112290,Kochi,P120,Cold Pressed Olive Oil,Grocery,S008,FreshBasket Foods,5,649,5,PAY5274,CC,Success,2026-08-24,Cancelled,3082.75
+ORD1272,2026-08-04,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh,P103,USB-C Cable,Electronics,S001,TechNova Supplies,1,299,5,PAY5272,Cash on Delivery,Success,2026-08-04,Processing,284.05
+ORD1284,2026-07-06,C022,Sneha Pillai,sneha.pillai@example.com,+919847112290,Kochi,P116,Building Blocks Set,Toys,S007,PlayZone Traders,4,1199,5,PAY5284,Credit Card,Success,2026-07-07,Delivered,4556.2
+ORD1252,02-09-2026,C022,Sneha Pillai,sneha.pillai@example.com,9847112290,Kochi,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,5,799,10,PAY5252,Debit Card,Success,2026-09-04,PROCESSING,3595.5
+ORD1265,2026-08-28,C013,Amit Shah,amit.shah@example.com,9685582861,Ahmedabad,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,,849,10,PAY5265,UPI,Failed,2026-08-30,Delivered,2292.3
+ORD1248,2026-03-28,C025,Gaurav Chopra,gaurav.chopra@example.com,9876543120,Chandigarh,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,2,849,0,PAY5248,Cash on Delivery,Success,2026-03-29,Delivered,1698.0
+ORD1253,2026-02-13,C010,Meena Singh,meena.singh@example.com,9210053353,Kolkata,P116,Building Blocks Set,Toys,S007,PlayZone Traders,4,1199,0,PAY5253,Debit Card,Success,2026-02-13,Processing,4796.0
+ORD1213,2026-03-09,C030,Pallavi Reddy,pallavi.reddy@example.com,9908712345,Hyderabad,P119,Organic Almonds 1kg,Grocery,S008,FreshBasket Foods,1,849,5,PAY5213,Cash on Delivery,Success,2026-03-11,Shipped,806.55
+ORD1230,"Jul 12, 2026",C027,Manoj Tiwari,manoj.tiwari@example.com,9826011345,Indore,P116,Building Blocks Set,Toys,S007,PlayZone Traders,3,1199,5,PAY5230,Net Banking,Success,2026-07-13,Shipped,
+ORD1268,2026-03-24,C024,Deepika Rao,deepika.rao@example.com,+91-98493-10456,Visakhapatnam,P113,Face Serum,Beauty,S006,GlowCare Cosmetics,0,799,10,PAY5268,Cash on Delivery,Failed,2026-03-25,Shipped,2157.3
+ORD1209,2026-03-17,C029,Tarun Bhatia,tarun.bhatia@example.com,9811456620,Delhi,P118,Board Game Classic,Toys,S007,PlayZone Traders,5,899,10,PAY5209,Net Banking,Success,2026-03-17,Shipped,4045.5
+ORD1287,2026-05-06,C018,Sanjay  Menon,sanjay.menon@example.com,+91-91319-94523,Kochi,P118,Board Game Classic,Toys,S007,PlayZone Traders,3,899,15,PAY5287,UPI,Success,2026-05-06,Shipped,2292.45
